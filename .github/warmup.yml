@@ -1,15 +1,14 @@
 name: Warm-Up (Broken Runner)
 
 
-
 on:
   push:
     branches: [main]
 
-    
+
 jobs:
   broken:
-    runs-on: windows-1999
+    runs-on: ubuntu-slim
     steps:
       - name: Say hello
         run: echo "This will never run."
