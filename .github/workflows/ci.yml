@@ -23,7 +23,7 @@ jobs:
         run: npm install
 
       - name: Run index.js
-        run: node index.js
+        run: node index.js && echo "index.js ran successfully" && exit 0
 
         
 # Task 2: Add caching step here
