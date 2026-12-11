@@ -47,3 +47,10 @@ jobs:
 # job has a few steps. 
 # In most cases after you get runner what is the first step 
 # you would like to do to run all the steps of a job?
+
+
+
+# Do dependencies change in an application frequently?
+# an application that is maintained for many years or months?
+# does it change everyday? every week? every month?
+# does it change 10 times a day? 
