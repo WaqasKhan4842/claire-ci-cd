@@ -22,11 +22,28 @@ jobs:
       - name: Install dependencies
         run: npm install
 
-      - name: Run index.js
-        run: node index.js && echo "index.js ran successfully" && exit 0
-
         
 # Task 2: Add caching step here
 # Task 3: Add install, test, and upload-artifact steps here
 # Task 4: Add "create issue on failure" step at the bottom
 # Task 5: Add "generate and upload image" step here
+
+
+
+
+# why is choosing the right runner important?
+# You have a step of work that you want to run on a specific machine.
+#  - you are making big files, computations, or using a lot of memory. 
+ 
+# they had to run the entire test cases they run for many minutes
+# and they used to do alot more calculations 
+# those were producing big big files MBs of files. 
+
+# I hosted a self hoster runner.  died with OOM error. 
+# Out of memory 
+
+
+# We have a workflow that is going to run jobs and each
+# job has a few steps. 
+# In most cases after you get runner what is the first step 
+# you would like to do to run all the steps of a job?
